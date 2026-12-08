@@ -1,8 +1,8 @@
 {
   "source": "swissgroceries-mcp",
   "chain": "coop",
-  "fetchedAt": "2026-12-07T15:28:25.934Z",
-  "count": 103,
+  "fetchedAt": "2026-12-08T15:32:15.184Z",
+  "count": 105,
   "offers": [
     {
       "id": "6346775",
@@ -71,17 +71,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3080750_900.jpg?_=1749794010523"
     },
     {
-      "id": "3481749",
-      "name": "Wienerli 2 Paar 5x  200g",
-      "price": 8.95,
-      "unit": "1000 g",
-      "normalPrice": 13.75,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-34%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/wienerli-weisswuerste/p/3481749",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3481749_900.jpg?_=1791275023546"
-    },
-    {
       "id": "3090304",
       "name": "Orangen blond",
       "price": 2.2,
@@ -93,6 +82,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3090304_001.jpg?_=1637064606707"
     },
     {
+      "id": "3481749",
+      "name": "Wienerli 2 Paar 5x  200g",
+      "price": 8.95,
+      "unit": "1000 g",
+      "normalPrice": 13.75,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-34%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/wienerli-weisswuerste/p/3481749",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3481749_900.jpg?_=1791275023546"
+    },
+    {
       "id": "7438622",
       "name": "Naturafarm Rind/Schwein Hackfleisch gemischt ca. 400g",
       "price": 7.4,
@@ -101,7 +101,7 @@
       "validUntil": "2026-12-13T22:00:00.000Z",
       "discount": "-11%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/hackfleisch/p/7438622",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7438622_001.jpg?_=1782333877699"
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7438622_001.jpg?_=1796683319435"
     },
     {
       "id": "7557085",
@@ -225,6 +225,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3406440_001.jpg?_=1796160450870"
     },
     {
+      "id": "5734605",
+      "name": "Primagusto Clementinen",
+      "price": 6.8,
+      "unit": "2.3 kg",
+      "normalPrice": 11.35,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-40%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/fruechte/zitrusfruechte/clementinen-mandarinen/p/5734605",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/5734605_001.jpg?_=1702881131330"
+    },
+    {
       "id": "7040292",
       "name": "Naturaplan Bio Kürbis Butternuss klein 1 Stück",
       "price": 6.35,
@@ -236,15 +247,15 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7040292_001.jpg?_=1791232823773"
     },
     {
-      "id": "7444458",
-      "name": "Super Soft Sensation 3-lagig 32 Rollen",
-      "price": 18.95,
-      "unit": "",
-      "normalPrice": 26.5,
+      "id": "7498244",
+      "name": "Burger XXL Schmelzkäse Scheiben",
+      "price": 1.6,
+      "unit": "200 g",
+      "normalPrice": 3.25,
       "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-28%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7444458",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7444458_001.jpg?_=1769480731655"
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/p/7498244",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7498244_001.jpg?_=1789763789350"
     },
     {
       "id": "4489512",
@@ -258,15 +269,15 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4489512_001.jpg?_=1788212192889"
     },
     {
-      "id": "7498244",
-      "name": "Burger XXL Schmelzkäse Scheiben",
-      "price": 1.6,
-      "unit": "200 g",
-      "normalPrice": 3.25,
+      "id": "7444458",
+      "name": "Super Soft Sensation 3-lagig 32 Rollen",
+      "price": 18.95,
+      "unit": "",
+      "normalPrice": 26.5,
       "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/schmelzkaese-bratkaese/p/7498244",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7498244_001.jpg?_=1789763789350"
+      "discount": "-28%",
+      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7444458",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7444458_001.jpg?_=1769480731655"
     },
     {
       "id": "4027586",
@@ -324,17 +335,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4160649_900.jpg?_=1791279228043"
     },
     {
-      "id": "7148851",
-      "name": "Persil Kraft-Gel Universal 80 Waschgänge",
-      "price": 27.95,
-      "unit": "3.6 l",
-      "normalPrice": 51,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-45%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/waschen-textilpflege/waschmittel/universal-white/p/7148851",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7148851_001.jpg?_=1772748964573"
-    },
-    {
       "id": "7556635",
       "name": "Poulet-Minifilet ca. 500g",
       "price": 7,
@@ -344,6 +344,17 @@
       "discount": "-50%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/gefluegel/p/7556635",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7556635_001.jpg?_=1791279245782"
+    },
+    {
+      "id": "7148851",
+      "name": "Persil Kraft-Gel Universal 80 Waschgänge",
+      "price": 27.95,
+      "unit": "3.6 l",
+      "normalPrice": 51,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-45%",
+      "productUrl": "https://www.coop.ch/de/haushalt-tier/waschen-textilpflege/waschmittel/universal-white/p/7148851",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7148851_001.jpg?_=1772748964573"
     },
     {
       "id": "7489441",
@@ -357,15 +368,15 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7489441_001.jpg?_=1770792211055"
     },
     {
-      "id": "5734605",
-      "name": "Primagusto Clementinen",
-      "price": 6.8,
-      "unit": "2.3 kg",
-      "normalPrice": 11.35,
+      "id": "6080446",
+      "name": "Primagusto Fairtrade Ananas 1 Stück",
+      "price": 3.95,
+      "unit": "1 piece",
+      "normalPrice": 4.95,
       "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-40%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/fruechte/zitrusfruechte/clementinen-mandarinen/p/5734605",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/5734605_001.jpg?_=1702881131330"
+      "discount": "-20%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/fruechte/exotische-fruechte/ananas/p/6080446",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/6080446_001.jpg?_=1763160801212"
     },
     {
       "id": "3023427",
@@ -379,17 +390,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3023427_900.jpg?_=1784794206072"
     },
     {
-      "id": "6080446",
-      "name": "Primagusto Fairtrade Ananas 1 Stück",
-      "price": 3.95,
-      "unit": "1 piece",
-      "normalPrice": 4.95,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-20%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/fruechte/exotische-fruechte/ananas/p/6080446",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/6080446_001.jpg?_=1763160801212"
-    },
-    {
       "id": "6995916",
       "name": "Tela Viva Haushaltspapier FSC 16 Rollen",
       "price": 12.95,
@@ -399,17 +399,6 @@
       "discount": "-50%",
       "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/haushaltspapier/p/6995916",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/6995916_001.jpg?_=1659608030834"
-    },
-    {
-      "id": "3152769",
-      "name": "Tuc Cracker Original 2x  300g",
-      "price": 6.8,
-      "unit": "600 g",
-      "normalPrice": 9.8,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-30%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/salzgebaeck-flutes/cracker/p/3152769",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3152769_900.jpg?_=1667825826186"
     },
     {
       "id": "7250192",
@@ -423,6 +412,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7250192_001.jpg?_=1790802039986"
     },
     {
+      "id": "3152769",
+      "name": "Tuc Cracker Original 2x  300g",
+      "price": 6.8,
+      "unit": "600 g",
+      "normalPrice": 9.8,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-30%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/salzgebaeck-flutes/cracker/p/3152769",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3152769_900.jpg?_=1667825826186"
+    },
+    {
       "id": "4865033",
       "name": "Naturafarm Quick Nuss-Schinkli ca. 1.1kg",
       "price": 20.35,
@@ -432,17 +432,6 @@
       "discount": "-50%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/p/4865033",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4865033_001.jpg?_=1769762054182"
-    },
-    {
-      "id": "7444120",
-      "name": "Oecoplan Goldmelisse white 3-lagig 32 Rollen",
-      "price": 18.95,
-      "unit": "",
-      "normalPrice": 26.5,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-28%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7444120",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7444120_001.jpg?_=1764629675687"
     },
     {
       "id": "3060410",
@@ -456,6 +445,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3060410_001.jpg?_=1747438246969"
     },
     {
+      "id": "7444120",
+      "name": "Oecoplan Goldmelisse white 3-lagig 32 Rollen",
+      "price": 18.95,
+      "unit": "",
+      "normalPrice": 26.5,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-28%",
+      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7444120",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7444120_001.jpg?_=1764629675687"
+    },
+    {
       "id": "3938003",
       "name": "Zweifel Chips Salt & Vinegar 3x  175g",
       "price": 9.45,
@@ -465,6 +465,17 @@
       "discount": "-25%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/chips-popcorn/vinegar-gewuerz-chips/p/3938003",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3938003_900.jpg?_=1796115196531"
+    },
+    {
+      "id": "3409659",
+      "name": "Naturaplan Bio Spinat",
+      "price": 4.5,
+      "unit": "300 g",
+      "normalPrice": 6.5,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-30%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/weiteres-gemuese/blattgemuese-artischocken/p/3409659",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3409659_001.jpg?_=1711119579750"
     },
     {
       "id": "7444459",
@@ -500,17 +511,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4922122_001.jpg?_=1723449923619"
     },
     {
-      "id": "3409659",
-      "name": "Naturaplan Bio Spinat",
-      "price": 4.5,
-      "unit": "300 g",
-      "normalPrice": 6.5,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-30%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/weiteres-gemuese/blattgemuese-artischocken/p/3409659",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3409659_001.jpg?_=1711119579750"
-    },
-    {
       "id": "6865138",
       "name": "Kleenex Balsam Taschentücher Box, 1x56 Stück 4x  1ST",
       "price": 7.95,
@@ -531,6 +531,17 @@
       "discount": "-33%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/raclette-fondue/raclette/p/4160496",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4160496_900.jpg?_=1769669029651"
+    },
+    {
+      "id": "3886050",
+      "name": "Bell Mini Landjäger 4x25g",
+      "price": 1.95,
+      "unit": "100 g",
+      "normalPrice": 3.95,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/p/3886050",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3886050_001.jpg?_=1783024547560"
     },
     {
       "id": "3532743",
@@ -555,17 +566,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3153299_900.jpg?_=1796115170314"
     },
     {
-      "id": "3886050",
-      "name": "Bell Mini Landjäger 4x25g",
-      "price": 1.95,
-      "unit": "100 g",
-      "normalPrice": 3.95,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/snacks-apero/p/3886050",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3886050_001.jpg?_=1783024547560"
-    },
-    {
       "id": "3060599",
       "name": "Lammnierstück ca. 210g",
       "price": 8.05,
@@ -574,7 +574,7 @@
       "validUntil": "2026-12-13T22:00:00.000Z",
       "discount": "-30%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepacktes-frischfleisch/lamm-gitzi/p/3060599",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3060599_001.jpg?_=1723106137040"
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3060599_001.jpg?_=1796709855725"
     },
     {
       "id": "7619197",
@@ -742,17 +742,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7258374_001.jpg?_=1709897647186"
     },
     {
-      "id": "7039057",
-      "name": "Naturaplan Bio Kürbis oranger Knirps klein 1 Stück",
-      "price": 5.55,
-      "unit": "1 piece",
-      "normalPrice": 6.95,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-20%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/weiteres-gemuese/zucchetti-kuerbis-aubergine/p/7039057",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7039057_001.jpg?_=1791233658728"
-    },
-    {
       "id": "3154126",
       "name": "Ritz Crackers 3x  200g",
       "price": 7.1,
@@ -762,6 +751,17 @@
       "discount": "-30%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/salzgebaeck-flutes/cracker/p/3154126",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3154126_900.jpg?_=1625658151525"
+    },
+    {
+      "id": "7039057",
+      "name": "Naturaplan Bio Kürbis oranger Knirps klein 1 Stück",
+      "price": 5.55,
+      "unit": "1 piece",
+      "normalPrice": 6.95,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-20%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fruechte-gemuese/weiteres-gemuese/zucchetti-kuerbis-aubergine/p/7039057",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7039057_001.jpg?_=1791233658728"
     },
     {
       "id": "4326028",
@@ -786,17 +786,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7517303_L002.jpg?_=1773677603109"
     },
     {
-      "id": "7421353",
-      "name": "Oecoplan Haushaltspapier white short 3-lagig 12 Rollen",
-      "price": 11.25,
-      "unit": "",
-      "normalPrice": 22.5,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/haushaltspapier/p/7421353",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7421353_001.jpg?_=1764628359856"
-    },
-    {
       "id": "5985677",
       "name": "Tempo Feuchtes Toilettenpapier Sanft & Sensitiv 42 Tücher 4x  42ST",
       "price": 7.95,
@@ -806,6 +795,17 @@
       "discount": "-41%",
       "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/feuchttuecher/p/5985677",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/5985677_900.jpg?_=1796115771603"
+    },
+    {
+      "id": "7421353",
+      "name": "Oecoplan Haushaltspapier white short 3-lagig 12 Rollen",
+      "price": 11.25,
+      "unit": "",
+      "normalPrice": 22.5,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/haushaltspapier/p/7421353",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7421353_001.jpg?_=1764628359856"
     },
     {
       "id": "7518946",
@@ -841,17 +841,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7520595_001.jpg?_=1785444754833"
     },
     {
-      "id": "4865035",
-      "name": "Naturafarm Quick Schüfeli ca. 820g",
-      "price": 11.85,
-      "unit": "820 g",
-      "normalPrice": 23.75,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/p/4865035",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4865035_001.jpg?_=1724223922430"
-    },
-    {
       "id": "3020306",
       "name": "Russischer Salat 4x  260g",
       "price": 4.75,
@@ -863,6 +852,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3020306_900.jpg?_=1796115309809"
     },
     {
+      "id": "4865035",
+      "name": "Naturafarm Quick Schüfeli ca. 820g",
+      "price": 11.85,
+      "unit": "820 g",
+      "normalPrice": 23.75,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/p/4865035",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4865035_001.jpg?_=1724223922430"
+    },
+    {
       "id": "3532741",
       "name": "Cailler Souvenir Milchschokoladentafel 5x  100g",
       "price": 12.8,
@@ -872,17 +872,6 @@
       "discount": "-20%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/schokolade-suessigkeiten/tafelschokolade/milch/p/3532741",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3532741_900.jpg?_=1671702124988"
-    },
-    {
-      "id": "5907417",
-      "name": "Smelties Bio Maisflips nature ab 6+ Monate",
-      "price": 2.6,
-      "unit": "50 g",
-      "normalPrice": 3.3,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-21%",
-      "productUrl": "https://www.coop.ch/de/baby-kind/babynahrung/snacks-bisquits-riegel/snacks-6-monate-/p/5907417",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/5907417_001.jpg?_=1789108426871"
     },
     {
       "id": "4403169",
@@ -907,6 +896,28 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3381715_900.jpg?_=1758867489457"
     },
     {
+      "id": "5907417",
+      "name": "Smelties Bio Maisflips nature ab 6+ Monate",
+      "price": 2.6,
+      "unit": "50 g",
+      "normalPrice": 3.3,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-21%",
+      "productUrl": "https://www.coop.ch/de/baby-kind/babynahrung/snacks-bisquits-riegel/snacks-6-monate-/p/5907417",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/5907417_001.jpg?_=1789108426871"
+    },
+    {
+      "id": "1000026021",
+      "name": "Amarone della Valpolicella DOCG classico Zeni 6x  75cl",
+      "price": 74.7,
+      "unit": "4500 ml",
+      "normalPrice": 149.7,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/weine/alle-weine/rotweine/p/1000026021",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/1000026021_900.jpg?_=1773391997268"
+    },
+    {
       "id": "7518947",
       "name": "Mollini IP-Suisse Mozzarella Mini 2x  145g",
       "price": 3.5,
@@ -927,17 +938,6 @@
       "discount": "-30%",
       "productUrl": "https://www.coop.ch/de/haushalt-tier/waschen-textilpflege/waschmittel/sensitive/p/7253535",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7253535_001.jpg?_=1747955440241"
-    },
-    {
-      "id": "1000026021",
-      "name": "Amarone della Valpolicella DOCG classico Zeni 6x  75cl",
-      "price": 74.7,
-      "unit": "4500 ml",
-      "normalPrice": 149.7,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/weine/alle-weine/rotweine/p/1000026021",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/1000026021_900.jpg?_=1773391997268"
     },
     {
       "id": "3170451",
@@ -962,17 +962,6 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7348756_900.jpg?_=1764585149989"
     },
     {
-      "id": "7533670",
-      "name": "Tempo Smart Soft WC Papier ohne Hülse 4-lagig 12 Rollen",
-      "price": 13.95,
-      "unit": "",
-      "normalPrice": 27.9,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7533670",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7533670_001.jpg?_=1778493688997"
-    },
-    {
       "id": "5985680",
       "name": "Tempo Feuchtes Toilettenpapier Sanft & Pflegend 42 Tücher 4x  42ST",
       "price": 7.95,
@@ -995,6 +984,17 @@
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7257318_001.jpg?_=1712829373140"
     },
     {
+      "id": "7533670",
+      "name": "Tempo Smart Soft WC Papier ohne Hülse 4-lagig 12 Rollen",
+      "price": 13.95,
+      "unit": "",
+      "normalPrice": 27.9,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/toilettenpapier/toilettenpapier/p/7533670",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7533670_001.jpg?_=1778493688997"
+    },
+    {
       "id": "6995914",
       "name": "Tela Toilettenpapier Futura FSC 3-lagig 30 Rollen",
       "price": 15.5,
@@ -1015,17 +1015,6 @@
       "discount": "-31%",
       "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/speck-schinkli/schinkli-schuefeli/p/4865036",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4865036_001.jpg?_=1724223935743"
-    },
-    {
-      "id": "6817200",
-      "name": "Zewa Wisch & Weg Haushaltspapier dekor 16 Rollen",
-      "price": 14.5,
-      "unit": "",
-      "normalPrice": 29,
-      "validUntil": "2026-12-13T22:00:00.000Z",
-      "discount": "-50%",
-      "productUrl": "https://www.coop.ch/de/haushalt-tier/toiletten-haushaltpapier/haushaltspapier/p/6817200",
-      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/6817200_001.jpg?_=1738287682553"
     },
     {
       "id": "3713177",
@@ -1136,6 +1125,39 @@
       "discount": "-28%",
       "productUrl": "https://www.coop.ch/de/weine/alle-weine/schaumweine/frankreich/p/4117303",
       "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4117303_001.jpg?_=1581443700057"
+    },
+    {
+      "id": "4320861",
+      "name": "Zweifel Chips Salt & Vinegar Big Pack XXL",
+      "price": 6.3,
+      "unit": "380 g",
+      "normalPrice": 9.1,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-30%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/suesses-snacks/chips-snacks/chips-popcorn/vinegar-gewuerz-chips/p/4320861",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/4320861_001.jpg?_=1647850869026"
+    },
+    {
+      "id": "7557042",
+      "name": "ASC Labeyrie Coeur fil.saumon fumé",
+      "price": 18.95,
+      "unit": "300 g",
+      "normalPrice": 37.9,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-50%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/abgepackter-fisch/abgepackter-frischfisch/p/7557042",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/7557042_001.jpg?_=1782461652882"
+    },
+    {
+      "id": "3041956",
+      "name": "Linzertorte",
+      "price": 3.5,
+      "unit": "450 g",
+      "normalPrice": 4.4,
+      "validUntil": "2026-12-13T22:00:00.000Z",
+      "discount": "-20%",
+      "productUrl": "https://www.coop.ch/de/lebensmittel/brot-backwaren/kuchen-suessgebaeck/kuchen-toertchen/p/3041956",
+      "imageUrl": "https://www.coop.ch/img/produkte/310_310/RGB/3041956_001.jpg?_=1751496799377"
     }
   ]
 }
